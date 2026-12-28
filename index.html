@@ -4,10 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Saif Anwar | Data analyst and MIS executive in Jaipur</title>
-<meta name="description" content="Saif Anwar is a data analyst and MIS executive in Jaipur. Power BI dashboards, reporting and internal tools for everyday business work.">
+<meta name="description" content="Saif Anwar is a data analyst and MIS executive in Jaipur. Power BI dashboards, reporting and internal tools, built with Google Apps Script and AI tools like Claude.">
 <meta property="og:title" content="Saif Anwar | Data analyst and MIS executive">
 <meta property="og:description" content="Power BI dashboards, reporting and internal tools for everyday business work.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://saifanw.github.io/">
+<meta property="og:image" content="https://saifanw.github.io/images/saif.jpg">
+<link rel="canonical" href="https://saifanw.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -41,7 +44,7 @@ h2{font-size:34px;margin-bottom:10px}
 .big img,.tool img{border:1px solid var(--line);border-radius:10px}
 h3{font-size:23px;margin-bottom:10px}
 .with{color:var(--soft);font-size:15.5px}
-.job{background:var(--tint);margin-top:76px;padding:68px 0}
+.job{background:var(--tint);margin-top:0;padding:68px 0}
 .job .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px}
 .job ul{margin:0;padding:0;list-style:none}.job li{padding:13px 0;border-top:1px solid #cbd9d1}.job li:first-child{border-top:0;padding-top:0}.job li b{display:block}
 .job section{padding:0}
@@ -53,7 +56,7 @@ dt{color:var(--soft)}dd{margin:0}dd b{display:block}dd p{margin:4px 0 0}
 .end{background:var(--deep);color:#dcebe5;margin-top:84px;padding:64px 0}.end h2{color:#fff}.end a{color:#fff}.end .mail{font-size:clamp(20px,3.4vw,30px);font-weight:600;overflow-wrap:anywhere}
 @media(max-width:820px){
  .intro{grid-template-columns:1fr;gap:0;padding-top:30px}.intro>div{padding-bottom:34px}.intro img{width:210px;height:230px}
- .big,.job .g,.tools{grid-template-columns:minmax(0,1fr);gap:22px}.tools{gap:40px}section{padding-top:58px}.job{margin-top:58px;padding:54px 0}
+ .big,.job .g,.tools{grid-template-columns:minmax(0,1fr);gap:22px}.tools{gap:40px}section{padding-top:58px}.job{padding:54px 0}
  .row{grid-template-columns:1fr;gap:2px}h2{font-size:29px}nav b{width:100%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -61,11 +64,11 @@ dt{color:var(--soft)}dd{margin:0}dd b{display:block}dd p{margin:4px 0 0}
 </head>
 <body>
 <header class="hero"><div class="w">
-  <nav><b>Saif Anwar</b><a href="#work">Work</a><a href="#hospital">Current job</a><a href="#log">Work log</a><a href="#contact">Contact</a></nav>
+  <nav><b>Saif Anwar</b><a href="#hospital">Current job</a><a href="#work">Projects</a><a href="#log">Work log</a><a href="#contact">Contact</a></nav>
   <div class="intro">
     <div>
       <h1>I make reports and tools that save people time.</h1>
-      <p>I'm Saif, an MIS executive and data analyst in Jaipur. Most of my day goes into cleaning up data, building dashboards, and replacing registers and scattered sheets with something simpler.</p>
+      <p>I'm Saif, an MIS executive and data analyst in Jaipur. Most of my day goes into cleaning up data, building dashboards, and replacing registers and scattered sheets with something simpler. I use Claude AI to build and test them faster.</p>
       <a class="bt" href="Saif-Anwar-CV.pdf">Download CV</a><a href="https://www.linkedin.com/in/saif-anwar-analyst/">LinkedIn</a>
     </div>
     <img src="images/saif.jpg" width="300" height="340" alt="Saif Anwar">
@@ -73,6 +76,31 @@ dt{color:var(--soft)}dd{margin:0}dd b{display:block}dd p{margin:4px 0 0}
 </div></header>
 
 <main>
+<div class="job" id="hospital"><div class="w g">
+  <section>
+    <h2>My current job</h2>
+    <p>Since November 2026 I've been the MIS executive at Asthma Bhawan, a hospital in Jaipur.</p>
+    <p>I work on an internal portal for management and a phone app for staff. They run on Google Sheets and Apps Script, because that is where the hospital's data already lives.</p>
+    <p>Staff can use the app in English or Hindi. It is an internal system, so I don't share screenshots or data from it.</p>
+  </section>
+  <ul>
+    <li><b>Leave requests</b>Staff apply on their phone, and the request goes to the right approver.</li>
+    <li><b>Daily checklists and tasks</b>Everyone sees their own work for the day and marks it done.</li>
+    <li><b>Nursing roster</b>One form for the morning, evening and night shifts, with handover notes.</li>
+    <li><b>Help tickets</b>Problems are logged, assigned and followed until they are closed.</li>
+    <li><b>Inventory and registration reports</b>Stock levels and patient counts for management. The registration report shows counts only, never names.</li>
+    <li><b>Staff responsibilities</b>A page that shows who is responsible for what, and how often.</li>
+    <li><b>Weekly performance scores</b>How much planned work was finished, and how much on time. <a href="demo.html">Try a demo with made-up data</a>.</li>
+  </ul>
+</div></div>
+
+<section><div class="w">
+  <h2>How I work</h2>
+  <p>I start by asking who will use the report and what they need to decide. That usually removes half the charts.</p>
+  <p>I use Claude AI, mostly Claude Code, to write, test and fix code. I decide what the tool should do, how the data is structured and who can see what. Nothing goes live until it has been tested and I have checked it.</p>
+  <p class="with"><b>Data:</b> Power BI, SQL, Excel, Python, Looker Studio, Microsoft Fabric<br><b>Apps:</b> Google Sheets, Apps Script, JavaScript, Firebase<br><b>AI:</b> Claude, Claude Code</p>
+</div></section>
+
 <section id="work"><div class="w">
   <h2>Power BI dashboards</h2>
   <p class="lead">Two practice projects, done from raw CSV files to a finished report. The write-ups are on GitHub.</p>
@@ -92,23 +120,6 @@ dt{color:var(--soft)}dd{margin:0}dd b{display:block}dd p{margin:4px 0 0}
   </article>
 </div></section>
 
-<div class="job" id="hospital"><div class="w g">
-  <section>
-    <h2>My current job</h2>
-    <p>Since November 2026 I've been the MIS executive at Asthma Bhawan, a hospital in Jaipur.</p>
-    <p>I work on an internal portal for management and a phone app for staff. They run on Google Sheets and Apps Script, because that is where the hospital's data already lives.</p>
-    <p>Staff can use the app in English or Hindi. It is an internal system, so I don't share screenshots or data from it.</p>
-  </section>
-  <ul>
-    <li><b>Leave requests</b>Staff apply on their phone, and the request goes to the right approver.</li>
-    <li><b>Daily checklists and tasks</b>Everyone sees their own work for the day and marks it done.</li>
-    <li><b>Nursing roster</b>One form for the morning, evening and night shifts, with handover notes.</li>
-    <li><b>Help tickets</b>Problems are logged, assigned and followed until they are closed.</li>
-    <li><b>Inventory and registration reports</b>Stock levels and patient counts for management. The registration report shows counts only, never names.</li>
-    <li><b>Staff responsibilities</b>A page that shows who is responsible for what, and how often.</li>
-  </ul>
-</div></div>
-
 <section><div class="w">
   <h2>Web tools I've built</h2>
   <p class="lead">Independent projects. All three are live, so you can open them and try them.</p>
@@ -119,24 +130,15 @@ dt{color:var(--soft)}dd{margin:0}dd b{display:block}dd p{margin:4px 0 0}
   </div>
 </div></section>
 
-<section><div class="w">
-  <h2>How I work</h2>
- 
-  <p>I start by asking who will use the report and what they need to decide. That usually removes half the charts.</p>
-  <p>I use AI tools to write code faster. Planning the tool, structuring the data, testing it and putting it live are my job, and I can explain how each part works.</p>
-  <p class="with">Power BI, SQL, Excel, Python, Google Sheets, Apps Script, Looker Studio, Microsoft Fabric, Firebase</p>
-</div></section>
-
 <section id="log"><div class="w">
   <h2>Work log</h2>
   <p class="lead">What I've been working on, newest first.</p>
   <dl>
     <!-- NEW ENTRY: copy one "row" and put it on top -->
-       <div class="row"><dt>December 2026</dt><dd><b>Weekly performance scores</b><p>Added a weekly score for each team member, showing how much planned work was finished and how much was on time, with an eight-week trend and a department view for management.</p></dd></div>
-       <div class="row"><dt>December 2026</dt><dd><b>A duty view for every nurse</b><p>Each nurse now opens the app to see their own shift times and who else is on duty with them over the coming days, read straight from the live roster. Duty, roster and team all sit on one clean screen, in English or Hindi.</p></dd></div>
-    <div class="row"><dt>December 2026</dt><dd><b>Safer leave and attendance trends</b><p>Leave requests now follow staffing rules, so a shift is never left short, and simple charts show how attendance moves over time.</p></dd></div>
-   
-        <div class="row"><dt>December 2026</dt><dd><b>One home page for the hospital's systems</b><p>Rebuilt the management portal around a single map, so forms, people, reports and tickets are all reached from one screen.</p></dd></div>
+    <div class="row"><dt>December 2026</dt><dd><b>Weekly performance scores</b><p>Added a weekly score for each team member, showing how much planned work was finished and how much was on time, with an eight-week trend and a department view for management.</p></dd></div>
+    <div class="row"><dt>December 2026</dt><dd><b>A duty view for every nurse</b><p>Each nurse now opens the app to see their own shift times and who else is on duty with them over the coming days, read straight from the live roster. Duty, roster and team all sit on one clean screen, in English or Hindi.</p></dd></div>
+    <div class="row"><dt>December 2026</dt><dd><b>Safer leave and attendance trends</b><p>Leave requests now follow staffing rules, which helps avoid short shifts, and simple charts show how attendance moves over time.</p></dd></div>
+    <div class="row"><dt>December 2026</dt><dd><b>One home page for the hospital's systems</b><p>Rebuilt the management portal around a single map, so forms, people, reports and tickets are all reached from one screen.</p></dd></div>
     <div class="row"><dt>December 2026</dt><dd><b>Nursing roster and daily scheduler</b><p>Added a form for each nursing shift with handover notes, and a daily work report that staff can fill in on their phone and save as a PDF.</p></dd></div>
     <div class="row"><dt>December 2026</dt><dd><b>Reports for management</b><p>Built a patient registration dashboard that works on counts only, and an inventory dashboard covering seven stores.</p></dd></div>
     <div class="row"><dt>December 2026</dt><dd><b>Staff app</b><p>Added notices with phone notifications, personal notes, help requests, leave cover and birthday wishes.</p></dd></div>
@@ -153,6 +155,7 @@ dt{color:var(--soft)}dd{margin:0}dd b{display:block}dd p{margin:4px 0 0}
     <div class="row"><dt>Mar 2026 to now</dt><dd><b>Data Analyst and Product Builder, DataPlay</b>Independent work, Jaipur</dd></div>
     <div class="row"><dt>Aug to Dec 2023</dt><dd><b>AutoCAD Drafter, SK Laser Company</b>Hyderabad</dd></div>
     <div class="row"><dt>Jan to Apr 2023</dt><dd><b>Sales and Marketing Intern, Gallantry Group</b>Hyderabad</dd></div>
+    <div class="row"><dt>Certificate pending</dt><dd><b>M.Tech</b>Vivekananda Global University, Jaipur. Studies completed.</dd></div>
     <div class="row"><dt>2016 to 2021</dt><dd><b>B.Tech, Mechanical Engineering</b>Dr. Radhakrishnan Institute of Technology, Jaipur</dd></div>
   </dl>
 </div></section>
